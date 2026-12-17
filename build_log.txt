@@ -1,0 +1,219 @@
+1>------ Rebuild All started: Project: ZERO_CHECK, Configuration: Release Win32 ------
+1>  Checking Build System
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/stable/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/stable/src/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/stable/src/foundCore/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/stable/src/crashHandler/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/stable/src/filterStream/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/stable/src/matrixUtilities/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/stable/src/ostools/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/stable/src/serial/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/stable/src/stream/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/stable/src/xml/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/stable/src/xmlReaderWriter/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/stable/src/excelXml/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/stable/test/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/stable/test/test/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/stable/test/excelXml/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/stable/test/foundCore/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/stable/test/matrixUtilities/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/stable/test/stream/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/stable/test/xml/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/stable/test/ostools/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/stable/test/filterStream/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_core/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_core/src/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_core/src/actinCore/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_core/src/actinCore/foundCommon/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_core/src/actinCore/licenseCheck/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_core/src/actinCore/function/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_core/src/actinCore/planarGeometry/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_core/src/actinCore/geometry/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_core/src/actinCore/sensorInterface/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_core/src/actinCore/shapeFitting/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_core/src/actinCore/shapeProximity/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_core/src/actinCore/signalFilter/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_core/src/actinCore/manipulator/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_core/src/actinCore/controlCore/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_core/src/actinCore/control/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_core/src/actinCore/motionPlanning/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_core/src/actinCore/dynamicControl/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_core/src/actinCore/pathPlanningCore/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_core/src/apps/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_core/samples/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_core/samples/actinCoreSamples/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_core/examples/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_core/examples/src/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_core/examples/src/controlExecutiveModifierExample/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_core/examples/src/externalCollisionDetectionExample/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_core/examples/src/pathPlanningCoreExample/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_core/test/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_core/test/actinCore/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_core/test/actinCore/foundCommon/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_core/test/actinCore/function/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_core/test/actinCore/geometry/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_core/test/actinCore/licenseCheck/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_core/test/actinCore/manipulator/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_core/test/actinCore/pathPlanningCore/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_core/test/actinCore/planarGeometry/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_core/test/actinCore/shapeFitting/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_core/test/actinCore/shapeProximity/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_core/test/actinCore/control/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_core/test/actinCore/controlCore/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_core/test/actinCore/motionPlanning/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/src/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/src/interProcessCore/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/src/interProcessCore/dataStoreInterface/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/src/interProcessCore/dataTransferInterface/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/src/rtControl/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/src/rtControl/rtCommon/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/src/rtControl/controlTask/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/src/rtControl/controlTransfer/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/src/rtControl/rtController/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/src/rtControl/stateMachine/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/src/sharedMemory/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/src/sharedMemory/sharedMemoryCommon/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/src/ethercat/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/src/ethercat/ethercatCommon/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/src/metrics/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/src/rtos32/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/src/rtos32/rtos32Common/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/src/rtos32/acontisRtosVmSharedMemory/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/src/rtos32/acontisEcMasterEthercat/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/src/rtos32/rtos32Controller/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/apps/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/apps/rtos32ControllerApp/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/apps/rtSystemControllerApp/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/apps/stateMachineDiagramGeneratorApp/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/apps/dataStoreAccessProfilingApp/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/apps/stateMachineProfilingApp/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/test/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/test/interProcessCore/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/test/interProcessCore/dataSerialization/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/test/interProcessCore/dataStoreInterface/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/test/interProcessCore/dataTransferInterface/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/test/sharedMemory/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/test/sharedMemory/sharedMemoryCommon/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/test/rtControl/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/test/rtControl/rtCommon/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/test/rtControl/rtController/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/test/rtControl/controlTransfer/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/test/rtControl/controlTask/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/test/rtControl/stateMachine/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/examples/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/examples/dataStoreConfigExample/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/examples/dataTransferConfigExample/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/examples/dataStoreAccessExample/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/examples/fileStreamTransferLayerExample/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/examples/fileStreamTransferExample/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/actin_ipc/examples/localBufferDataTransferExample/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/ssinnovations/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/ssinnovations/src/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/ssinnovations/src/ssiController/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/ssinnovations/src/ssiController/ssiControllerInterface/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/ssinnovations/src/ssiController/ssiRtControl/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/ssinnovations/src/ssiController/ssiEthercat/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/ssinnovations/examples/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/ssinnovations/apps/CMakeFiles/generate.stamp is up-to-date.
+1>  CMake does not need to re-run because D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/ssinnovations/apps/ssiRobotControllerApp/CMakeFiles/generate.stamp is up-to-date.
+2>------ Rebuild All started: Project: ssiController-ssiEthercat, Configuration: Release Win32 ------
+3>------ Rebuild All started: Project: ssiController-ssiRtControl, Configuration: Release Win32 ------
+4>------ Rebuild All started: Project: ssiController-ssiControllerInterface, Configuration: Release Win32 ------
+2>  Building Custom Rule D:/Energid/ActinRtos32SdkForSsi_1.0.0/ssinnovations/src/ssiController/ssiEthercat/CMakeLists.txt
+2>  CMake does not need to re-run because D:\Energid\ActinRtos32SdkForSsi_1.0.0\build\ssinnovations\src\ssiController\ssiEthercat\CMakeFiles\generate.stamp is up-to-date.
+2>  ecSsiEthercatTokens.cpp
+2>  ecSsiInstrumentDriveTool.cpp
+2>  ecSsiOptitrackShcdSlave.cpp
+3>  Building Custom Rule D:/Energid/ActinRtos32SdkForSsi_1.0.0/ssinnovations/src/ssiController/ssiRtControl/CMakeLists.txt
+2>  ecSsiCiA402Slave.cpp
+2>  ecSsiSerialSlave.cpp
+3>  CMake does not need to re-run because D:\Energid\ActinRtos32SdkForSsi_1.0.0\build\ssinnovations\src\ssiController\ssiRtControl\CMakeFiles\generate.stamp is up-to-date.
+2>  ecTemplateInstSsiEthercat.cpp
+3>  ecSsiRunMotionScript.cpp
+3>  ecNullSpaceControllerTask.cpp
+4>  Building Custom Rule D:/Energid/ActinRtos32SdkForSsi_1.0.0/ssinnovations/src/ssiController/ssiControllerInterface/CMakeLists.txt
+4>  CMake does not need to re-run because D:\Energid\ActinRtos32SdkForSsi_1.0.0\build\ssinnovations\src\ssiController\ssiControllerInterface\CMakeFiles\generate.stamp is up-to-date.
+4>  ecSsiInstrumentDriveTool.cpp
+4>  ecSsiControllerInterfaceTokens.cpp
+4>  ecSsiControllerInterface.cpp
+4>  ecSsiArmInterface.cpp
+4>  ecSsiJoggingInputAccessors.cpp
+4>  ecSsiShcdInterface.cpp
+2>  ecCartDigitalInput.cpp
+2>  ecCartDigitalOutput.cpp
+2>  ecSsiCameraActuator.cpp
+2>  ecSsiActiveArmParallelLinkGroup.cpp
+2>  ecDigitalInputSlave.cpp
+2>  ecDigitalInputSlave3.cpp
+2>  ecDigitalOutputSlave.cpp
+2>  ecRfidSlave.cpp
+3>  ssiController-ssiRtControl.vcxproj -> D:\Energid\ActinRtos32SdkForSsi_1.0.0\build\lib\ecSsiRtControl.lib
+4>  ssiController-ssiControllerInterface.vcxproj -> D:\Energid\ActinRtos32SdkForSsi_1.0.0\build\lib\ecSsiControllerInterface.lib
+2>  ecSsiCartRegistartion2.cpp
+2>  ecSsiSetupJoints.cpp
+2>  ecSsiTelescopicJoint.cpp
+2>  ecIngeniaServoDriveSlave.cpp
+2>  ecSsiDriveActuatorSlaveGroup.cpp
+2>  ecEL1008.cpp
+2>  ecEL2008.cpp
+2>  ecDigitalInputSlave2.cpp
+2>  ecIngeniaTiDrive.cpp
+2>  ecSsiSerialSlaveStapler.cpp
+2>  ecSsiSetupJointsPitch.cpp
+2>  ssiController-ssiEthercat.vcxproj -> D:\Energid\ActinRtos32SdkForSsi_1.0.0\build\lib\ecSsiEthercat.lib
+5>------ Rebuild All started: Project: ssiApps-ssiRobotControllerApp, Configuration: Release Win32 ------
+5>  Building Custom Rule D:/Energid/ActinRtos32SdkForSsi_1.0.0/ssinnovations/apps/ssiRobotControllerApp/CMakeLists.txt
+5>  CMake does not need to re-run because D:\Energid\ActinRtos32SdkForSsi_1.0.0\build\ssinnovations\apps\ssiRobotControllerApp\CMakeFiles\generate.stamp is up-to-date.
+5>  main.cpp
+5>  ecRTOS32Initialize.cpp
+5>     Creating library D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/lib/ssiRobotControllerApp.lib and object D:/Energid/ActinRtos32SdkForSsi_1.0.0/build/lib/ssiRobotControllerApp.exp
+5>  ssiApps-ssiRobotControllerApp.vcxproj -> D:\Energid\ActinRtos32SdkForSsi_1.0.0\build\bin\ssiRobotControllerApp.exe
+5>  
+5>  VsProjRTOS32PostBuild: Param1="Release"
+5>  VsProjRTOS32PostBuild: Param2="D:\Energid\ActinRtos32SdkForSsi_1.0.0\build\bin\ssiRobotControllerApp.exe"
+5>  VsProjRTOS32PostBuild: Param3="EcRTOS32WinApplication.cfg"
+5>  VsProjRTOS32PostBuild: RTTARGET=C:\Program Files (x86)\On Time RTOS-32 6.0
+5>  
+5>  VsProjRTOS32PostBuild: Using release configuration
+5>  VsProjRTOS32PostBuild: ssiRobotControllerApp
+5>  Locate ssiRobotControllerApp
+5>  RTTarget-32 Locator 6.10 (c) 1996,2017 On Time Informatik GmbH
+5>  Information: No size reduction in compressing Physical .tls, storeing instead
+5>  
+5>  !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+5>  
+5>                         VsProjRTOS32PostBuild
+5>  
+5>  Methods to start the release image:
+5>  
+5>  Two different methods are supported:
+5>  
+5>  I - System Manager
+5>  
+5>  - Through System Manager GUI
+5>  - Through System Manager-created launch shortcuts and batch files
+5>  
+5>  II - Manually (without System Manager
+5>  
+5>  - CALL: "%RTE_ROOT%Bin\Windows\x64\RtosUpload.exe" -config "'%RTE_ROOT%Bin\Windows\config\Rtos-32.config' -vmf '%RTE_ROOT%Bin\Windows\vmf.bin'" "D:\Energid\ActinRtos32SdkForSsi_1.0.0\build\bin\ssiRobotControllerApp.bin"
+5>  
+5>  - CALL: RtosUpload.exe -config "'..\config\Rtos-32.config' -vmf '..\vmf.bin'" "D:\Energid\ActinRtos32SdkForSsi_1.0.0\build\bin\ssiRobotControllerApp.bin"
+5>    FROM: "C:\Program Files (x86)\acontis_technologies\EC-WinRTOS-32\Bin\Windows\x64"
+5>  
+5>  - Create a link with:
+5>    Start In: %RTE_ROOT%Bin\Windows
+5>    Target  : x64\RtosUpload.exe -config "'config\Rtos-32.config' -vmf 'vmf.bin'" "D:\Energid\ActinRtos32SdkForSsi_1.0.0\build\bin\ssiRobotControllerApp.bin"
+5>    The length of 'Target' is limited. If maximum is exceeded you should copy "ssiRobotControllerApp.bin" to "C:\Program Files (x86)\acontis_technologies\EC-WinRTOS-32\Bin\RTOS-32\x86" and use
+5>    Target  : x64\RtosUpload.exe -config "'config\Rtos-32.config' -vmf 'vmf.bin'" "..\RTOS-32\x86\ssiRobotControllerApp.bin"
+5>  The 'On Time RTOS-32 Evaluation Kit' doesn't support building an release image!
+5>  
+5>  !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+5>  
+6>------ Rebuild All started: Project: ALL_BUILD, Configuration: Release Win32 ------
+6>  Building Custom Rule D:/Energid/ActinRtos32SdkForSsi_1.0.0/CMakeLists.txt
+6>  CMake does not need to re-run because D:\Energid\ActinRtos32SdkForSsi_1.0.0\build\CMakeFiles\generate.stamp is up-to-date.
+7>------ Skipped Rebuild All: Project: INSTALL, Configuration: Release Win32 ------
+7>Project not selected to build for this solution configuration 
+========== Rebuild All: 6 succeeded, 0 failed, 1 skipped ==========
