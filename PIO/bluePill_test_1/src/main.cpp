@@ -1,18 +1,50 @@
+#include "TB6612FNG.h"
+#include "Quadrature_enc.h"
 
-#include <Arduino.h>
+TB6612FNG motorDriver;
+Quadrature_enc encoder;
 
-#define LED_PIN PC13
+double voltInMotorA = 0;
+double voltInMotorB = 0;
 
 void setup()
 {
-    pinMode(LED_PIN, OUTPUT);
+  Serial.begin(115200);
+
+  motorDriver.config(7, 12, 255);
+  motorDriver.configMotorA(4, 6, 5, false);
+  motorDriver.configMotorB(8, 9, 10, true);
+
+  motorDriver.init();
+  motorDriver.initMotorA();
+  motorDriver.initMotorB();
+
+  motorDriver.enableMotorA();
+  motorDriver.enableMotorB();
+
+  encoder.config(5800, PB3, PB4, []() { encoder.isrFunction(); });
+  encoder.init();
 }
 
 void loop()
 {
-    digitalWrite(LED_PIN, LOW);
-    delay(125/2);
+  encoder.update();
 
-    digitalWrite(LED_PIN, HIGH);
-    delay(125/2);
+  Serial.println(encoder.getAngle());
+
+//   while (Serial.available() > 0)
+//   {
+//     voltInMotorA = Serial.readString().toDouble();
+//     // voltInMotorB = Serial.readString().toDouble();
+//     Serial.println(voltInMotorA);
+//   }
+
+//   Serial.print(voltInMotorA);
+//   Serial.print("\t");
+//   Serial.println(voltInMotorB);
+
+//   motorDriver.commandMotorA(voltInMotorA);
+//   motorDriver.commandMotorB(voltInMotorB);
+
+  delay(10);
 }
