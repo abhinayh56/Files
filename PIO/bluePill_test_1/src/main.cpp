@@ -2,8 +2,8 @@
 #include "Quadrature_enc.h"
 
 TB6612FNG motorDriver;
-// Quadrature_enc encoder_1;
-// Quadrature_enc encoder_2;
+Quadrature_enc encoder_1;
+Quadrature_enc encoder_2;
 
 double voltInMotorA = 0;
 double voltInMotorB = 0;
@@ -23,32 +23,31 @@ void setup()
   motorDriver.enableMotorA();
   motorDriver.enableMotorB();
 
-  // encoder_1.config(5800, PB3, PB4, []() { encoder_1.isrFunction(); });
-  // encoder_2.config(5800, PA12 PA15, []() { encoder_2.isrFunction(); });
+  encoder_1.config(5800, PB12, PB13, []() { encoder_1.isrFunction(); });
+  encoder_2.config(5800, PB14, PB15, []() { encoder_2.isrFunction(); });
 
-  // encoder_1.init();
-  // encoder_2.init();
+  encoder_1.init();
+  encoder_2.init();
 }
 
 void loop()
 {
-  // encoder_1.update();
-  // encoder_2.update();
+  encoder_1.update();
+  encoder_2.update();
 
-//   Serial.print(encoder_1.getAngle());
-//   Serial.print("\t");
-//   Serial.println(encoder_2.getAngle());
+  Serial.print(encoder_1.getAngle() * RAD_TO_DEG);
+  Serial.print("\t");
+  Serial.println(encoder_2.getAngle() * RAD_TO_DEG);
 
   while (Serial.available() > 0)
   {
     voltInMotorA = Serial.readString().toDouble();
     voltInMotorB = voltInMotorA;
   }
-  Serial.println(voltInMotorA);
 
-//   Serial.print(voltInMotorA);
-//   Serial.print("\t");
-//   Serial.println(voltInMotorB);
+  // Serial.print(voltInMotorA);
+  // Serial.print("\t");
+  // Serial.println(voltInMotorB);
 
   motorDriver.commandMotorA(voltInMotorA);
   motorDriver.commandMotorB(voltInMotorB);
