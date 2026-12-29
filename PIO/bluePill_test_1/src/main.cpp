@@ -12,9 +12,9 @@ void setup()
 {
   Serial.begin(115200);
 
-  motorDriver.config(PA11, 12, 255);
-  motorDriver.configMotorA(PB9, PB0, PA7, false);
-  motorDriver.configMotorB(PB8, PA6, PA7, true);
+  motorDriver.config(PA6, 12, 255);
+  motorDriver.configMotorA(PA3, PA5, PA4, false);
+  motorDriver.configMotorB(PB1, PA7, PB0, false);
 
   motorDriver.init();
   motorDriver.initMotorA();
@@ -43,7 +43,6 @@ void loop()
   {
     voltInMotorA = Serial.readString().toDouble();
     voltInMotorB = voltInMotorA;
-    Serial.println(voltInMotorA);
   }
   Serial.println(voltInMotorA);
 
@@ -51,8 +50,8 @@ void loop()
 //   Serial.print("\t");
 //   Serial.println(voltInMotorB);
 
-  motorDriver.commandMotorA(5);
-  motorDriver.commandMotorB(5);
+  motorDriver.commandMotorA(voltInMotorA);
+  motorDriver.commandMotorB(voltInMotorB);
 
   delay(10);
 }
